@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书种草改写"
+  short_description: "把原稿或产品资料改成真实、克制、可直接发布的小红书种草文案"
+  default_prompt: "Use $xiaohongshu-rewriter to rewrite this material as a truthful and restrained Xiaohongshu seeding post."
